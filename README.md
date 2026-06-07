@@ -4,9 +4,10 @@
 
 **Generate NFT collections with AI — from text prompts to on-chain metadata.**
 
+### 🔗 [Live Demo](https://marishaa256-dotcom.github.io/ai-nft-generator/)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![Live Demo](https://img.shields.io/badge/demo-live-purple.svg)](https://marishaa256-dotcom.github.io/ai-nft-generator/)
 
 [Features](#features) · [Quick Start](#quick-start) · [Trait System](#trait-system) · [Commands](#commands) · [Architecture](#architecture)
 
