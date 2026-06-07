@@ -1,0 +1,103 @@
+collection:
+  name: "AI Apes"
+  description: "A unique collection of AI-generated apes"
+  size: 100
+  output_dir: "./output"
+  creator: "Your Name"
+  website: "https://yourproject.com"
+  royalty_bps: 500
+
+image:
+  model: "stabilityai/stable-diffusion-xl-base-1.0"
+  width: 1024
+  height: 1024
+  guidance_scale: 7.5
+  num_inference_steps: 50
+  seed: 42
+  negative_prompt: "blurry, low quality, distorted, deformed, ugly"
+  scheduler: "euler_a"
+
+traits:
+  - name: "Background"
+    options:
+      - value: "Blue Sky"
+        weight: 30
+        prompt: "blue sky with fluffy clouds background"
+      - value: "Sunset"
+        weight: 25
+        prompt: "vibrant orange sunset gradient background"
+      - value: "Galaxy"
+        weight: 15
+        prompt: "deep space galaxy with colorful nebulas"
+      - value: "Neon City"
+        weight: 10
+        prompt: "cyberpunk neon city lights background"
+      - value: "Solid Gold"
+        weight: 5
+        prompt: "shimmering solid gold metallic background"
+
+  - name: "Fur Color"
+    options:
+      - value: "Brown"
+        weight: 35
+        prompt: "brown fur"
+      - value: "Golden"
+        weight: 25
+        prompt: "golden yellow fur"
+      - value: "Black"
+        weight: 20
+        prompt: "black fur"
+      - value: "Albino"
+        weight: 10
+        prompt: "white albino fur"
+      - value: "Rainbow"
+        weight: 5
+        prompt: "rainbow gradient fur"
+      - value: "Diamond"
+        weight: 3
+        prompt: "diamond encrusted sparkling fur"
+
+  - name: "Eyes"
+    options:
+      - value: "Normal"
+        weight: 40
+        prompt: "normal brown eyes"
+      - value: "Laser"
+        weight: 15
+        prompt: "glowing red laser eyes"
+      - value: "Diamond"
+        weight: 10
+        prompt: "sparkling diamond eyes"
+      - value: "Cyber"
+        weight: 8
+        prompt: "cybernetic glowing blue eyes"
+
+  - name: "Accessory"
+    options:
+      - value: "None"
+        weight: 30
+        prompt: ""
+      - value: "Gold Chain"
+        weight: 20
+        prompt: "wearing a thick gold chain necklace"
+      - value: "Crown"
+        weight: 10
+        prompt: "wearing a royal golden crown"
+      - value: "Halo"
+        weight: 5
+        prompt: "with a glowing golden halo above head"
+      - value: "Diamond Grillz"
+        weight: 3
+        prompt: "with diamond grillz on teeth"
+
+metadata:
+  standard: "erc721"
+  base_uri: "ipfs://YOUR_CID"
+  name_prefix: "AI Ape"
+  description: "A unique AI-generated ape from the AI Apes collection"
+  external_url: "https://yourproject.com/apes/{id}"
+
+ipfs:
+  provider: "pinata"
+  pinata_api_key: "${PINATA_API_KEY}"
+  pinata_secret: "${PINATA_SECRET}"

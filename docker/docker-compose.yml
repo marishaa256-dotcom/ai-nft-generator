@@ -1,0 +1,20 @@
+version: "3.8"
+
+services:
+  generator:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ../collections:/app/collections
+      - ~/.cache/huggingface:/root/.cache/huggingface
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    command: ["generate", "--config", "/app/collections/my-collection/config.yaml"]
